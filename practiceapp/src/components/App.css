@@ -1,0 +1,69 @@
+/* App.css */
+/* Add this at the very top of App.css */
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* Takes up 100% of the Viewport Height */
+  background-color: #eef2f5; /* A nice soft background for the whole page */
+}
+/* Centers the whole app on the screen and gives it a clean card look */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9fc;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 400px;
+  margin: 60px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  
+  
+}
+
+.title {
+  color: #2c3e50;
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 28px;
+  text-align: center;
+}
+
+.subtitle {
+  color: #7f8c8d;
+  margin-top: 0;
+  margin-bottom: 30px;
+  font-size: 16px;
+  text-align: center;
+}
+
+.generate-btn {
+  background-color: #6c5ce7;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  margin-bottom: 30px;
+}
+
+.generate-btn:hover {
+  background-color: #5b4bc4;
+}
+
+.generate-btn:active {
+  transform: scale(0.97); /* Adds a slight "click" pressing effect */
+}
